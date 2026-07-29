@@ -35,6 +35,4 @@ For attribution in academic contexts, please cite this work as:
 }
 ```
 
-## License
 
-This repository is MIT-licensed.
